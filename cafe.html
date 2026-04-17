@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Midnight Brew</title>
+  <link rel="stylesheet" href="cafe.css">
+</head>
+
+<body>
+  <nav class="navbar">
+    <h2>Midnight Brew ☕</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#foods">Food</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#cart">Cart</a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="hero">
+    <h1>Welcome to Midnight Brew</h1>
+    <p>Delicious Coffee & Tasty Food 😋</p>
+  </section>
+
+  <section class="location">
+    <h2>Our Location 📍</h2>
+    <p>Indore, India</p>
+  </section>
+
+  <section id="foods" class="foods">
+    <h2>Popular Dishes 🍽️</h2>
+
+    <div class="food-container">
+      <div class="food-card">
+        <img src="https://freepngimg.com/thumb/pizza/19-pizza-png-image.png" alt="Pizza">
+        <h3>Pizza</h3>
+      </div>
+
+      <div class="food-card">
+        <img src="https://static.vecteezy.com/system/resources/previews/027/254/408/original/delicious-burger-full-hd-fast-food-png.png" alt="Burger">
+        <h3>Burger</h3>
+      </div>
+
+      <div class="food-card">
+        <img src="https://www.pngarts.com/files/1/Coffee-PNG-Free-Download.png" alt="Coffee">
+        <h3>Coffee</h3>
+      </div>
+    </div>
+  </section>
+
+  <div class="search-box">
+    <input 
+      type="text" id="search" placeholder="Search food..." onkeyup="searchItem()">
+  </div>
+
+  <div class="filters">
+  <button onclick="filterMenu('all')">All</button>
+  <button onclick="filterMenu('snacks')">Snacks</button>
+  <button onclick="filterMenu('meals')">Meals</button>
+  <button onclick="filterMenu('drinks')">Drinks</button>
+  </div>
+
+  <section id="menu">
+    <h2>Menu</h2>
+    <div class="menu"></div>
+  </section>
+
+  <section id="cart" class="cart-section">
+    <h2>Cart 🛒</h2>
+    <div id="cart-items"></div>
+    <button onclick="placeOrder()">Place Order</button>
+  </section>
+
+  <div class="dark-mode">
+    <button onclick="toggleDark()">Dark Mode</button>
+  </div>
+  <div id="toast"></div>
+
+  <script src="cafe.js"></script>
+
+</body>
+</html>
